@@ -10,7 +10,7 @@ Skriv in följande:
 
 * sudo service apache2 restart
 # MYSQL
-****Setup
+**Setup
 
 Kör
 
